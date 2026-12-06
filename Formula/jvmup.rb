@@ -3,7 +3,6 @@
 class Jvmup < Formula
   desc "Report available updates for sbt, Mill, Maven and Gradle dependencies"
   homepage "https://github.com/frikit/jvm-dependency-updates"
-  version "0.1.0"
   license "Apache-2.0"
 
   on_macos do
