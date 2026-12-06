@@ -19,7 +19,9 @@ brew tap frikit/tap
 brew install jvmup
 ```
 
-Upgrade with `brew upgrade jvmup`. macOS and Linux, amd64 and arm64.
+Upgrade with `brew update && brew upgrade jvmup`: Homebrew refreshes taps by
+itself only once a day, so `brew upgrade` alone can miss a new release.
+macOS and Linux, amd64 and arm64.
 
 ## How formulae are updated
 
