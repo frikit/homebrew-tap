@@ -7,23 +7,23 @@ class Jvmup < Formula
 
   on_macos do
     on_arm do
-      url "https://github.com/frikit/jvm-dependency-updates/releases/download/v0.10.8/jvmup_0.10.8_darwin_arm64.tar.gz"
-      sha256 "9b4f6f1808a3504822cdd43419c8da115984dd137794e20e2dac601e4ad95f9b"
+      url "https://github.com/frikit/jvm-dependency-updates/releases/download/v0.10.9/jvmup_0.10.9_darwin_arm64.tar.gz"
+      sha256 "e453dd548eeaec08f888a5453224c6fdd9ef5015a9691af9bcda9d7917517d3c"
     end
     on_intel do
-      url "https://github.com/frikit/jvm-dependency-updates/releases/download/v0.10.8/jvmup_0.10.8_darwin_amd64.tar.gz"
-      sha256 "0e04b10ff7c7698ac7e40a7a5b215c504979e3909db4ccfa2bb45066cc28e4d6"
+      url "https://github.com/frikit/jvm-dependency-updates/releases/download/v0.10.9/jvmup_0.10.9_darwin_amd64.tar.gz"
+      sha256 "53161d74ebf38306d6d86fa50594c0bbb25d0de36ccaf408c5238e62e2d64856"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/frikit/jvm-dependency-updates/releases/download/v0.10.8/jvmup_0.10.8_linux_arm64.tar.gz"
-      sha256 "5942caaa1ba5dcf59c3719eb60fbc38d8b49f3a6e6866aca6aacb39da72be3aa"
+      url "https://github.com/frikit/jvm-dependency-updates/releases/download/v0.10.9/jvmup_0.10.9_linux_arm64.tar.gz"
+      sha256 "57343334f27354294dbb149a2ae703ff255a16bc0ecad9146a6f7f3161253f10"
     end
     on_intel do
-      url "https://github.com/frikit/jvm-dependency-updates/releases/download/v0.10.8/jvmup_0.10.8_linux_amd64.tar.gz"
-      sha256 "086c6825c88f7d87575aa9071d77fdd561cd96bed51ffcbec528fedf70e5d162"
+      url "https://github.com/frikit/jvm-dependency-updates/releases/download/v0.10.9/jvmup_0.10.9_linux_amd64.tar.gz"
+      sha256 "d3f269a176fb1cf46f7f0379105af7dc4639232dc972762954a8caa29fad0854"
     end
   end
 
