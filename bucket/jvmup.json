@@ -1,18 +1,18 @@
 {
-  "version": "0.42.0",
+  "version": "0.43.0",
   "description": "Report available dependency updates for JVM builds",
   "homepage": "https://github.com/frikit/jvm-dependency-updates",
   "license": "Apache-2.0",
   "architecture": {
     "64bit": {
-      "url": "https://github.com/frikit/jvm-dependency-updates/releases/download/v0.42.0/jvmup_0.42.0_windows_amd64.zip",
-      "hash": "ac89afe0975196a259b839591359597cd59bbede8e7ff7f9e684cf7e69512183",
-      "extract_dir": "jvmup_0.42.0_windows_amd64"
+      "url": "https://github.com/frikit/jvm-dependency-updates/releases/download/v0.43.0/jvmup_0.43.0_windows_amd64.zip",
+      "hash": "2449e575528f1f2e32506112b0fbd1fc0bc167370348bf73b87726f306649387",
+      "extract_dir": "jvmup_0.43.0_windows_amd64"
     },
     "arm64": {
-      "url": "https://github.com/frikit/jvm-dependency-updates/releases/download/v0.42.0/jvmup_0.42.0_windows_arm64.zip",
-      "hash": "8c4544226a4db28bbfd5464844b1db34556d8b6d3296d7b2bcdaeb0bb02adc6c",
-      "extract_dir": "jvmup_0.42.0_windows_arm64"
+      "url": "https://github.com/frikit/jvm-dependency-updates/releases/download/v0.43.0/jvmup_0.43.0_windows_arm64.zip",
+      "hash": "a8cfb2f2e12d95adf95847b13ef3c4d80866676fdb197e9950b4557f66e3dc51",
+      "extract_dir": "jvmup_0.43.0_windows_arm64"
     }
   },
   "bin": "jvmup.exe",
